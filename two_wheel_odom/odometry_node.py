@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Ryota Furutani
+# SPDX-License-Identifier: BSD-3-Clause
+
 import math
 import rclpy
 from rclpy.node import Node
@@ -78,7 +81,7 @@ class OdometryNode(Node):
 
         # 速度
         # 今回は仮想エンコーダの更新周期を使用
-        dt = 0.05
+        dt = 1
         odom.twist.twist.linear.x = ds / dt
         odom.twist.twist.angular.z = dtheta / dt
 

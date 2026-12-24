@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Ryota Furutani
+# SPDX-License-Identifier: BSD-3-Clause
+
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import JointState
@@ -7,8 +10,8 @@ class FakeEncoderNode(Node):
         super().__init__('fake_encoder_node')
 
         # 仮想車輪の角速度 [rad/s]
-        self.left_velocity = 4.0
-        self.right_velocity = 2.0
+        self.left_velocity = 5.0
+        self.right_velocity = 5.0
 
         # 車輪の現在角度 [rad]
         self.left_position = 0.0
