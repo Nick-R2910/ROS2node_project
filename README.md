@@ -28,7 +28,13 @@ ros2 topic echo /odom --field twist.twist
 
 # fake_encoder_node.py
 ![test](https://github.com/Nick-R2910/ROS2node_project/actions/workflows/test.yml/badge.svg)
-
+＜使用方法＞\
+`self.left_velocity = 5.0`\
+`self.right_velocity = 5.0`\
+の値を変えることで左右の車輪の角速度[rad/s]を変更できます。\
+また、\
+self.dt = 1\
+の値を変えることで更新時間[s]を変更できます。
 # odometry_node.py
 ![test](https://github.com/Nick-R2910/ROS2node_project/actions/workflows/test.yml/badge.svg)
 
