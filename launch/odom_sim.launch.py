@@ -11,4 +11,4 @@ def generate_launch_description():
         executable='odometry_node',
         output='screen'       #ログを端末に出すための設定
         )
-    return launch.LaunchDescription([fake_encoder, odometry_node])
+    return launch.LaunchDescription([fake_encoder_node, odometry_node])
