@@ -26,9 +26,11 @@ ros2 topic echo /odom --field pose.pose
 ros2 topic echo /odom --field twist.twist
 ```
 
-## fake_encoder_node.py
+# fake_encoder_node.py
+![test](https://github.com/Nick-R2910/ROS2node_project/actions/workflows/test.yml/badge.svg)
 
-## odometry_node.py
+# odometry_node.py
+![test](https://github.com/Nick-R2910/ROS2node_project/actions/workflows/test.yml/badge.svg)
 
 ## インストール方法
 ```bash
