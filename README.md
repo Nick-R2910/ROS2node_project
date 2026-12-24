@@ -25,6 +25,14 @@ ros2 topic echo /odom --field pose.pose
 ```bash
 ros2 topic echo /odom --field twist.twist
 ```
+
+## インストール方法
+```bash
+cd ~
+git clone git@github.com:Nick-R2910/ROS2node_project.git
+cd robosys_ws
+```
+
 ## 必要なソフトウェア
 
 - Python
