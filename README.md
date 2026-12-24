@@ -25,5 +25,15 @@ ros2 topic echo /odom --field pose.pose
 ```bash
 ros2 topic echo /odom --field twist.twist
 ```
+## 必要なソフトウェア
 
+- Python
+
+## テスト環境
+
+- Ubuntu 24.04 LTS
+
+## 著作権とライセンス
+- このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
+- © 2026 Ryota Furutani
 
