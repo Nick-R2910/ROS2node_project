@@ -7,3 +7,23 @@
 シミュレーション用の仮想エンコーダのノードです。\
 `odometry_node.py`は`fake_encoder_node.py`や実際のエンコーダからのデータをサブスクライブして二輪ロボットの自己位置推定を行いその結果をパブリッシュするノードです。
 
+## ＜使用方法＞
+以下のコマンドを実行する
+```bash
+ros2 launch two_wheel_odom odom_sim.launch.py
+```
+別のターミナルを開き、以下のコマンドを実行する
+```bash
+ros2 topic echo /odom
+```
+`fake_encoder_node.py`で設定した条件で計算した位置、速度、姿勢を設定した更新時間で断続的にパブリッシュする\
+位置と姿勢だけを表示したい場合は以下のコマンドを実行する
+```bash
+ros2 topic echo /odom --field pose.pose
+```
+速度情報も表示したい場合は以下のコマンドを実行する
+```bash
+ros2 topic echo /odom --field twist.twist
+```
+
+
